@@ -6,11 +6,11 @@ plugins {
 
 android {
     namespace = "org.sample.app"
-    compileSdk = 37
+    compileSdk = 38
     defaultConfig {
         applicationId = "org.sample.app"
         minSdk = 26
-        targetSdk = 37
+        targetSdk = 38
         versionCode = 1
         versionName = "1.0.0"
     }
